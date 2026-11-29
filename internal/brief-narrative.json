@@ -1,51 +1,51 @@
 {
- "dateLine": "Sunday 29 November 2026",
+ "dateLine": "Monday 30 November 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Sunday 29 November 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Monday 30 November 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
-    "who": "Vallaeys",
-    "text": "The A$600 test credit is now at $0 remaining and review_cta_click still sits at 0 since the test started, so under the pre-written rule paid search stays paused: no qualified booking exists yet to justify spending against the credit cliff."
+    "who": "Marshall",
+    "text": "The landing-page test credit is fully drawn (creditRemainingExGst A$0 against spendExGst A$754.48) and campaignStatus is PAUSED, with raw paid clicks at 108, well past the 75-click check point."
    },
    {
-    "who": "Marshall",
-    "text": "Ads spend was $0 over the last 7 days with campaignStatus PAUSED; lifetime spend sits at $1,977.43 across 36 clicks (postRestartClicksSince8Sept 201), and rank lost (68.6%) is running well above budget lost (22%), so the 10% impression share looks capped by rank factors rather than budget."
+    "who": "Vallaeys",
+    "text": "Last 7 days show zero paid spend, clicks and impressions, consistent with the pause; since the test began ask_cta_click sits at 11 and review_cta_click at 0, so the deeper Cal.com booking step still has not converted."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "Since the landing page test began, ask_cta_click (11) and quick_question_click (5) show some engagement with the short first step, but review_cta_click stays at 0, and with totalPaidClicks at 108 the page has been well past the post-25 freeze point for some time, so no copy changes are open regardless."
+    "text": "On-page engagement skews to the shallow step: ask_cta_click 11 and quick_question_click 5 versus review_cta_click 0 since the test started, so visitors are trying the question form but not booking the review."
    },
    {
     "who": "Fishkin",
-    "text": "Organic Search held flat at 7 sessions both this week and last, the only trustworthy unpaid signal, while Direct also sat at 7/7, which per the caution is mostly Chris plus untracked referrers, not demand. Search Console (through 26 Nov, still lagging) shows 261 impressions but only 4 clicks, with queries like 'artificial intelligence automation agency' (position 64) and 'custom business dashboards' (position 52) sitting too low to earn clicks."
+    "text": "Organic Search is the one channel holding steady (7 sessions now vs 6 prior, google/organic 7 vs 5), while overall sessions fell 12% week on week (14 vs 16); yesterday (Sun 29) logged 0 sessions against 1 on the same weekday last week (Sun 22). Search Console data (through Fri 27, two days behind) shows just 3 clicks from 268 impressions over 8 days, with most queries sitting past position 40, so visibility is not yet converting. aiVisits is 0 this week, no answer-engine signal to report."
    }
   ],
   "actions": [
    {
-    "who": "Vallaeys",
-    "text": "Credit remaining has hit $0 (below the $30 threshold) with zero bookings recorded, so apply the pause-unless rule: paid search stays paused unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked, neither of which is met yet."
-   },
-   {
-    "who": "Vallaeys",
-    "text": "Chris, check the test log now: totalPaidClicks has reached 108, well past the 75-click checkpoint, so if relevant clicks are 75+ with zero qualified enquiries the red flag is live."
-   },
-   {
     "who": "Dib",
-    "text": "Three unverified enquiry candidates exist in eventsSinceStart.generate_lead since the test started: check the Formspree and Cal.com emails for source and grade each against the qualified rule (real business, repeatable admin process, named system) in the test log."
+    "text": "Grade the 3 generate_lead events logged since the test started against the qualified rule (real business, repeatable admin process, at least one named system); pull each Formspree or Cal.com email for its attached source before logging it."
+   },
+   {
+    "who": "Marshall",
+    "text": "The A$600 test credit is now exhausted (creditRemainingExGst A$0, expires 1 Dec) and paid search is already paused; the restart rule needs cost per qualified enquiry at A$480 or less plus at least one qualified booking, and with review_cta_click at 0 since start that second condition is not yet met."
+   },
+   {
+    "who": "Marshall",
+    "text": "Raw paid clicks have reached 108, past the 75-click check point. Chris should pull the test log and confirm whether relevant clicks are 75+ with zero qualified enquiries, which would trip the red flag."
    },
    {
     "who": "Gardner",
-    "text": "Standing item: logo and image assets for the serving ad groups (Agency) are still outstanding and need to be added."
+    "text": "Logo and image assets for the serving ad groups are still an open item."
    },
    {
     "who": "Wiebe",
-    "text": "Standing item: RSA descriptions on the non-Agency ads (Job Intake, SimPRO) still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success; these need updating to match current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Sun 22 Nov – Sat 28 Nov, vs the seven days before it",
+ "weeklySub": "Week of Mon 23 Nov – Sun 29 Nov, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
