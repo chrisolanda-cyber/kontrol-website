@@ -1,55 +1,55 @@
 {
- "dateLine": "Tuesday 1 December 2026",
+ "dateLine": "Wednesday 2 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Tuesday 1 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Wednesday 2 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The A$600 promo credit is now at $0 remaining ex GST and formally expires today, 1 Dec; lifetime test spend sits at $754.48 across 108 raw paid clicks, and with review_cta_click still at 0 there is no qualified booking to satisfy the pause-unless rule, so paid search stays paused."
-   },
-   {
-    "who": "Vallaeys",
-    "text": "Search Console still lags, data only runs through 28 Nov; over the last 30 days impression share is 10%, with 66.8% lost to rank versus 24.5% lost to budget, so the budget-lost trigger has not fired. No external account changes are recorded in the last 24 hours or 7 days, so nothing outside Chris has touched the account."
+    "text": "Landing-page test spend sits at A$754.48 ex GST against 108 raw clicks, and creditRemainingExGst is now A$0 with the A$600 promo expired 1 Dec: the pause-or-continue decision point is live."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "Of the 108 raw paid clicks since the test began, ask_cta_click sits at 11 and quick_question_click at 5, while review_cta_click is still 0; the page has been frozen since click 25, so there is no scope to adjust copy even with zero bookings."
+    "text": "Of the raw clicks since 6 Oct, ask_cta_click sits at 10 and quick_question_click at 5, but review_cta_click is still 0: visitors are taking the shallow ask-first step, not the deeper booking option."
+   },
+   {
+    "who": "Dib",
+    "text": "Three generate_lead events have accumulated since the test began (eventsSinceStart.generate_lead: 3); site-wide leads for the last 7 days sit at 0, so these need checking against the qualified rule rather than counted as fresh demand."
    },
    {
     "who": "Fishkin",
-    "text": "Sessions last7 are 11 versus 19 prior7 (down 42%), with yesterday (Mon 30) at 3 against 6 on the same weekday last week. AI Assistant sessions are flat at 0 for both periods and Direct fell from 10 to 5, neither is evidence of real demand; Organic Search, the only trustworthy unpaid channel, held close to flat at 6 versus 7."
+    "text": "Organic Search sessions fell from 8 to 5 week on week, still the only trustworthy unpaid signal: Search Console (lagging to 29 Nov) shows just 3 clicks from 308 impressions over 8 days, with the top page /simpro-xero-integration.html stuck at position 24 with zero clicks."
    }
   ],
   "actions": [
    {
     "who": "Marshall",
-    "text": "Credit remaining is now $0 ex GST and expires today; apply the pause rule as written, with no review booking logged yet keep paid search paused until a qualified enquiry at A$480 or less per enquiry is confirmed."
+    "text": "Credit remaining is now A$0 and the promo has expired: keep paid search paused unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked a review."
    },
    {
-    "who": "Chris",
-    "text": "Raw paid clicks have reached 108, past the 75 red-flag threshold; check the test log for the relevant and qualified counts and confirm whether the red flag applies."
-   },
-   {
-    "who": "Dib",
-    "text": "Three generate_lead events have fired since the test started; check the Formspree and Cal.com email headers for source on each and grade them against the qualified rule in the test log."
+    "who": "Marshall",
+    "text": "Raw paid clicks have reached 108, well past the 75-click check point: pull the test log and confirm whether qualified enquiries are still at zero, which would trigger the red flag."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "Remember the landing page has been frozen since click 25; no further headline, offer or CTA edits unless something is actually broken."
+    "text": "Clicks are well past 25 (108 raw so far), so the page headline, offer and CTAs stay frozen unless something is broken."
+   },
+   {
+    "who": "Dib",
+    "text": "Three generate_lead events have fired since the test started: check the Formspree and Cal.com emails for source detail and grade each against the qualified rule (real business, repeatable admin process, named system)."
    },
    {
     "who": "Gardner",
-    "text": "Logo and image assets for the serving ad groups are still outstanding and need sourcing."
+    "text": "Standing item: logo and image assets for the serving ad groups (Agency, Job Intake) are still outstanding."
    },
    {
     "who": "Wiebe",
-    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success; update them to match current site stats."
+    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Tue 24 Nov – Mon 30 Nov, vs the seven days before it",
+ "weeklySub": "Week of Wed 25 Nov – Tue 1 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
