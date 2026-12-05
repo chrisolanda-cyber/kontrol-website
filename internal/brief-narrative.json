@@ -1,38 +1,42 @@
 {
- "dateLine": "Saturday 5 December 2026",
+ "dateLine": "Sunday 6 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Saturday 5 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Sunday 6 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The A$600 test credit is now at A$0 (expired 1 Dec) and ads.campaignStatus shows PAUSED, with spendLast7 and clicksLast7 both at zero: lifetime test spend sits at A$754.48 against 108 raw paid clicks since the test started."
+    "text": "The landing-page test credit sits at A$0 (creditRemainingExGst), used up ahead of the 1 Dec expiry, with total paid clicks at 108 and spend of A$754.48 ex GST; campaignStatus is PAUSED, which lines up with the rule to pause unless cost per qualified enquiry is A$480 or less and a qualified prospect has booked."
    },
    {
     "who": "Vallaeys",
-    "text": "Impression share sits at 10% for the 30 day window, with rank lost (73.5%) far outweighing budget lost (17.7%): while the campaign is paused this is moot, but it points to ad rank as the bigger constraint, not spend."
+    "text": "Ads spend and clicks are both zero for the last 7 days, impression share sits at 10% over 30 days with 71% lost to rank against 20.2% lost to budget; adsChanges shows zero external edits in the last 24h or 7d, so the paused test figures are not contaminated by outside account activity."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "Since the test began the landing page has logged 9 ask_cta_click and 2 quick_question_click events against zero review_cta_click: visitors are engaging with the question form but none have gone on to book the review."
+    "text": "Since the test began, ask_cta_click sits at 9 against review_cta_click at 0, so visitors are using the short question form but none have taken the deeper booking step; the page has been frozen since click 25, now at 108 total paid clicks."
    },
    {
     "who": "Fishkin",
-    "text": "Organic Search sessions fell from 7 to 2 week on week while Direct jumped from 7 to 15, and aiVisits.last7 is still zero so no AI assistant referral can be named yet: note that Search Console only runs through 2 Dec, two days behind yesterday (Fri 4), and shows 340 impressions but 0 clicks over that period."
+    "text": "Organic Search sessions fell to 3 from 7 while Direct rose to 15 from 7 (sessions last7 18, up 20%); Direct is not evidence of unpaid demand, and Organic Search, the only trustworthy unpaid signal, is down. Search Console data (through 3 Dec, lagging) shows 396 impressions over 8 days but 0 clicks, with 'ai agency australia' at position 17 and most other queries past position 30."
    }
   ],
   "actions": [
    {
     "who": "Marshall",
-    "text": "Credit remaining is A$0 and campaignStatus already shows PAUSED: confirm against the rule, cost per qualified enquiry at or under A$480 and at least one qualified prospect booked, before any restart."
+    "text": "Credit is exhausted at A$0; apply the pause rule as written, paid search stays off unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked."
    },
    {
     "who": "Dib",
-    "text": "totalPaidClicks has reached 108, well past the 75 mark and past the click 25 freeze point: check the test log now, if relevant clicks are 75 or more with zero qualified enquiries the red flag stands, and leave the page as is."
+    "text": "Total paid clicks have reached 108, past the 75 threshold; check the test log now, if relevant clicks are 75+ with zero qualified enquiries the red flag stands."
    },
    {
     "who": "Dib",
-    "text": "generate_lead has fired twice since the test started: check the Formspree and Cal.com emails for source on each and grade them against the qualified rule in the test log."
+    "text": "eventsSinceStart.generate_lead shows 2 unverified enquiry candidates since the test started; check the Formspree and Cal.com source email for each and grade them against the qualified rule in the test log."
+   },
+   {
+    "who": "Wiebe · Gardner",
+    "text": "The page has been frozen since click 25 and paid clicks are now at 108; make no further headline, offer or CTA changes unless the page is broken."
    },
    {
     "who": "Gardner",
@@ -40,12 +44,12 @@
    },
    {
     "who": "Wiebe",
-    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to match current site stats."
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Sat 28 Nov – Fri 4 Dec, vs the seven days before it",
+ "weeklySub": "Week of Sun 29 Nov – Sat 5 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
