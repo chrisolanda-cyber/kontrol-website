@@ -1,55 +1,51 @@
 {
- "dateLine": "Sunday 6 December 2026",
+ "dateLine": "Monday 7 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Sunday 6 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Monday 7 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The landing-page test credit sits at A$0 (creditRemainingExGst), used up ahead of the 1 Dec expiry, with total paid clicks at 108 and spend of A$754.48 ex GST; campaignStatus is PAUSED, which lines up with the rule to pause unless cost per qualified enquiry is A$480 or less and a qualified prospect has booked."
+    "text": "The A$600 promo credit is now at A$0 (expired 1 Dec) against A$754.48 ex GST spent on 108 raw landing page clicks, roughly A$6.99 a click, with only 1 generate_lead recorded against that spend."
    },
    {
     "who": "Vallaeys",
-    "text": "Ads spend and clicks are both zero for the last 7 days, impression share sits at 10% over 30 days with 71% lost to rank against 20.2% lost to budget; adsChanges shows zero external edits in the last 24h or 7d, so the paused test figures are not contaminated by outside account activity."
+    "text": "Campaign status now shows PAUSED, which lines up with the credit being exhausted; last 7 days spend and clicks both sit at 0, and impression share is 10% with 68.2% lost to rank versus 23.1% lost to budget, so budget was not the binding constraint."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "Since the test began, ask_cta_click sits at 9 against review_cta_click at 0, so visitors are using the short question form but none have taken the deeper booking step; the page has been frozen since click 25, now at 108 total paid clicks."
+    "text": "Of the 108 raw clicks since the test started, ask_cta_click fired 9 times and quick_question_click twice, but review_cta_click is still at 0, so nobody has taken the deeper booking step yet."
    },
    {
     "who": "Fishkin",
-    "text": "Organic Search sessions fell to 3 from 7 while Direct rose to 15 from 7 (sessions last7 18, up 20%); Direct is not evidence of unpaid demand, and Organic Search, the only trustworthy unpaid signal, is down. Search Console data (through 3 Dec, lagging) shows 396 impressions over 8 days but 0 clicks, with 'ai agency australia' at position 17 and most other queries past position 30."
+    "text": "Organic Search sessions fell to 3 from 7, the only unpaid signal worth trusting; Search Console (through 4 Dec, so two days old) shows just 1 click from 375 impressions over 8 days, with top queries ranking between position 17 and 79."
    }
   ],
   "actions": [
    {
     "who": "Marshall",
-    "text": "Credit is exhausted at A$0; apply the pause rule as written, paid search stays off unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked."
+    "text": "Credit is used up (A$0 remaining, expired 1 Dec): apply the pause rule now and confirm whether cost per qualified enquiry is A$480 or less with at least one qualified prospect booked before any resumption of spend."
    },
    {
     "who": "Dib",
-    "text": "Total paid clicks have reached 108, past the 75 threshold; check the test log now, if relevant clicks are 75+ with zero qualified enquiries the red flag stands."
+    "text": "Raw clicks have reached 108, past the 75-click checkpoint: check the test log for relevant and qualified counts; if relevant clicks are 75+ with zero qualified enquiries the red flag applies."
    },
    {
     "who": "Dib",
-    "text": "eventsSinceStart.generate_lead shows 2 unverified enquiry candidates since the test started; check the Formspree and Cal.com source email for each and grade them against the qualified rule in the test log."
-   },
-   {
-    "who": "Wiebe · Gardner",
-    "text": "The page has been frozen since click 25 and paid clicks are now at 108; make no further headline, offer or CTA changes unless the page is broken."
-   },
-   {
-    "who": "Gardner",
-    "text": "Logo and image assets for the serving ad groups are still outstanding."
+    "text": "generate_lead fired once since the test started: pull the Formspree or Cal.com email, check its source tags, and grade it against the qualified rule in the test log as an unverified enquiry."
    },
    {
     "who": "Wiebe",
-    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "text": "Standing item: logo and image assets for the serving ad groups are still outstanding."
+   },
+   {
+    "who": "Wiebe",
+    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Sun 29 Nov – Sat 5 Dec, vs the seven days before it",
+ "weeklySub": "Week of Mon 30 Nov – Sun 6 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
