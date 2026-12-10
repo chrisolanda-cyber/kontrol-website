@@ -1,51 +1,76 @@
 {
- "dateLine": "Thursday 10 December 2026",
- "edition": "daily",
+ "dateLine": "Friday 11 December 2026",
+ "edition": "weekly",
  "committee": {
-  "sub": "Morning brief · Thursday 10 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Friday 11 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The campaign sits PAUSED with creditRemainingExGst at $0 against lifetime spend of $1,977.43 ex GST across 201 clicks since the 8 Sept restart. With review_cta_click still at 0 since the test started, there is no booking to satisfy the pause-or-continue rule."
+    "text": "The A$600 test credit is now fully spent (creditRemainingExGst A$0), with A$754.48 ex-GST drawn over 108 raw paid clicks since 6 Oct, call it roughly A$7 a click, matching the Max Clicks cap, and the account now sits PAUSED."
    },
    {
     "who": "Vallaeys",
-    "text": "adsChanges shows externalLast24h and externalLast7d both at 0, so nothing outside Chris has touched the account and the test numbers are clean. totalPaidClicks is now 108, well past the 25-click freeze point, so the landing page must stay as is."
+    "text": "Impression share sits at 10% over 30 days, with 66.6% lost to rank versus 27.2% lost to budget, so this month's shortfall looks like an ad rank issue rather than a budget cap, and the change log shows no external edits this week (externalLast24h and externalLast7d both 0), so test numbers aren't contaminated."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "Since the test began, ask_cta_click sits at 8 and quick_question_click at 1, but review_cta_click is still 0. Visitors are only taking the shallow first step, nobody is moving to the deeper booking action."
+    "text": "Since the test started the dedicated page has logged 6 raw ask_cta_click and 1 raw quick_question_click against zero review_cta_click, so the short question form is drawing interest but nobody has booked the deeper 60-minute review yet, and the dedicated landing page doesn't even appear in this week's top landing pages, which is led by the homepage at 17 sessions."
    },
    {
-    "who": "Dib",
-    "text": "eventsSinceStart.generate_lead is 1, an unverified enquiry candidate that needs grading against the qualified rule in the test log. Separately, leads.last7 is 0, so no new volume has come through the wider site this week."
+    "who": "Fishkin",
+    "text": "Organic Search is the only trustworthy unpaid signal here and it did move, 6 sessions this week versus 1 prior with google/organic up to 5, but Search Console (data only through 8 Dec, already two days stale versus yesterday, Thu 10) still shows just 2 clicks from 398 impressions and core queries parked at positions 28 to 71; AI Assistant sessions were zero again this week so there's nothing yet to attribute."
    }
   ],
   "actions": [
    {
-    "who": "Chris",
-    "text": "totalPaidClicks has reached 108, past the 75-click check-in. Open the test log and confirm relevant and qualified counts; if relevant clicks are 75+ with zero qualified, the red flag applies."
+    "who": "Marshall",
+    "text": "Check the test log now that total paid clicks have reached 108, well past the 75-click threshold; if relevant clicks are 75+ with zero qualified enquiries logged, the red flag is live and needs recording."
    },
    {
-    "who": "Chris",
-    "text": "creditRemainingExGst is at $0, below the $30 trigger. Apply the rule as written: pause unless cost per qualified enquiry is $480 or less and at least one qualified prospect has booked, and review_cta_click is still 0 so no booking exists yet."
+    "who": "Vallaeys",
+    "text": "Apply the credit-exhaustion rule: creditRemainingExGst is A$0, so the pause stays in force unless cost per qualified enquiry is A$480 or under and at least one qualified prospect has booked a review."
    },
    {
-    "who": "Chris",
-    "text": "generate_lead shows 1 since the start of the test. Check the Formspree or Cal.com email for its source and grade it in the test log."
+    "who": "Dib",
+    "text": "Grade the one raw generate_lead fired since the test started against the qualified rule (real business, repeatable admin, named system), checking the Formspree/Cal.com email for its true source before counting it."
    },
    {
-    "who": "Chris",
-    "text": "Standing item: logo and image assets for the serving ad groups are still outstanding."
+    "who": "Gardner",
+    "text": "Remember the page has been frozen since click 25 under the test rules, so no further changes to headline, offer or CTAs unless something is actually broken."
    },
    {
-    "who": "Chris",
-    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "who": "Wiebe",
+    "text": "Logo and image assets for the currently serving ad groups are still outstanding and need finalising."
+   },
+   {
+    "who": "Vallaeys",
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success; these need updating to match current site stats."
    }
   ]
  },
- "weekly": [],
- "weeklySub": "Week of Thu 3 Dec – Wed 9 Dec, vs the seven days before it",
+ "weekly": [
+  [
+   "Landing-page test credit exhausted,",
+   "the A$600 promo credit is now at A$0 against 108 raw paid clicks and A$754.48 ex-GST spent since 6 Oct, with the account showing PAUSED and the pause-unless-rule now in force."
+  ],
+  [
+   "Sessions bounced back,",
+   "last7 sessions hit 32 versus 14 prior (up 129%), driven largely by a single day, Thu 10, which logged 15 sessions versus 0 on the same weekday last week, Thu 3."
+  ],
+  [
+   "No new qualified leads,",
+   "generate_lead fired once (raw) since the landing page test started, an unverified enquiry Chris still needs to check against the Formspree/Cal.com source data and grade, on top of the single genuine 23 Sept enquiry from a wholesale food business already on file."
+  ],
+  [
+   "Direct and organic moved, but AI Assistant stayed dark,",
+   "Direct sessions rose to 26 from 13 (largely Chris and untracked referrers, not demand), Organic Search grew to 6 from 1 with google/organic up to 5, while AI Assistant sessions were zero for a second straight week."
+  ],
+  [
+   "Search visibility remains thin,",
+   "Search Console data (through 8 Dec, two days behind yesterday) shows just 2 clicks from 398 impressions over 8 days, with top queries still sitting at positions 28 to 71 and the SimPRO/Xero integration page drawing 119 impressions but zero clicks at position 24."
+  ]
+ ],
+ "weeklySub": "Week of Fri 4 Dec – Thu 10 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
