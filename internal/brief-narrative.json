@@ -1,55 +1,51 @@
 {
- "dateLine": "Saturday 12 December 2026",
+ "dateLine": "Sunday 13 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Saturday 12 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Sunday 13 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "Spend sits at $754.48 ex-GST against 108 raw paid clicks since the test began, and the $600 credit is now at $0 (expired 1 Dec); campaign status is already PAUSED, consistent with the pause-unless rule while no qualified booking is confirmed."
-   },
-   {
-    "who": "Vallaeys",
-    "text": "Raw paid clicks have reached 108, well past the 75-click checkpoint, so the test log needs checking for relevant and qualified counts before the red flag can be confirmed. Search Console data only runs through 9 Dec, two days behind yesterday (Fri 11), so the 390 impressions and 3 clicks over 8 days are lagged, not current."
+    "text": "The A$600 Google Ads credit is now fully drawn (creditRemainingExGst A$0, expired 1 Dec), with raw spend of A$754.48 across 108 raw clicks since 6 Oct and zero qualified enquiries, so the pause rule applies: no enquiry at or under A$480 and no booking."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "The frozen landing page is still splitting intent: ask_cta_click sits at 4 against review_cta_click at 0 since launch, with quick_question_click at 1, so the shallow form is drawing some interest but nobody is booking the deeper review yet."
+    "text": "Of the 108 raw clicks on /free-workflow-review.html, only 2 ask_cta_click events and no review_cta_click have fired since the test started; the page has been frozen since click 25, so copy stays as is unless something breaks."
    },
    {
     "who": "Dib",
-    "text": "One generate_lead has fired since the test started (eventsSinceStart.generate_lead = 1); this is an unverified enquiry that needs checking against the Formspree/Cal.com source data and grading against the qualified rule before it counts as demand."
+    "text": "Leads stayed at zero last7 (0 vs prior7 0) even as sessions rose to 31 from 18; 27 of those 31 sessions were Direct, which is not evidence of unpaid demand, and the 23 Sept wholesale-food email remains the only enquiry on record for Chris to grade."
+   },
+   {
+    "who": "Fishkin",
+    "text": "Search Console data (through 10 Dec, lagging roughly two days behind yesterday Sat 12) shows just 3 clicks from 378 impressions, with core queries like 'ai automation agency australia' sitting at position 31; AI Assistant sessions were zero this week, so there's still no answer-engine signal showing up."
    }
   ],
   "actions": [
    {
-    "who": "Chris",
-    "text": "Pull the test log now: raw paid clicks have hit 108, past the 75 checkpoint, so confirm whether relevant clicks sit at 75+ with zero qualified enquiries, which would trigger the red flag."
-   },
-   {
-    "who": "Gardner",
-    "text": "The landing page is frozen past click 25 (now 108 raw clicks); keep headline, offer and CTAs as is unless something is broken."
-   },
-   {
     "who": "Marshall",
-    "text": "The $600 test credit is now at $0 and the campaign is already PAUSED; before any restart, confirm cost per qualified enquiry is $480 or less with at least one qualified prospect booked, per the standing rule."
+    "text": "Keep Kontrol Search National paused: the A$600 credit is used up (creditRemainingExGst A$0) and the pause rule needs cost per qualified enquiry at or under A$480 plus one qualified booking, neither of which exists yet."
    },
    {
     "who": "Dib",
-    "text": "Check the Formspree/Cal.com email for the generate_lead event fired since the test started (1 so far) and grade it in the test log against the qualified rule."
+    "text": "Check the test log now that raw paid clicks have hit 108, past the 75 mark: if relevant clicks are 75 or more with zero qualified enquiries, record the red flag."
    },
    {
     "who": "Gardner",
-    "text": "Standing: logo and image assets for the serving ad groups are still outstanding."
+    "text": "The landing page is frozen past click 25 (108 raw clicks logged): leave headline, offer and CTAs as is unless something breaks."
+   },
+   {
+    "who": "Gardner",
+    "text": "Logo and image assets for the serving ad groups are still outstanding."
    },
    {
     "who": "Wiebe",
-    "text": "Standing: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success; these need updating to current site stats."
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success: update them to match current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Sat 5 Dec – Fri 11 Dec, vs the seven days before it",
+ "weeklySub": "Week of Sun 6 Dec – Sat 12 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
