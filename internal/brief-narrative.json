@@ -1,47 +1,51 @@
 {
- "dateLine": "Tuesday 15 December 2026",
+ "dateLine": "Wednesday 16 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Tuesday 15 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Wednesday 16 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The test credit is used up (creditRemainingExGst is $0, against $754.48 spent since 6 Oct), and the campaign is PAUSED. With zero review_cta_click events recorded since the start, the pause-unless rule is doing its job: no qualified booking means spend stays off."
+    "text": "Spend sits at A$754.48 ex-GST against 108 raw paid clicks since the test started, and the credit is fully spent (A$0 remaining). Cost per click has stayed well under the A$6 test estimate, but with zero qualified enquiries logged the cost per qualified enquiry can't yet be calculated."
    },
    {
     "who": "Vallaeys",
-    "text": "Search Console data only runs through 12 Dec, so it is about two days behind yesterday (Mon 14) and should not be read as current. No outside account edits show in the last 24 hours or 7 days, so the test numbers are not contaminated from that angle."
+    "text": "No external Google Ads changes in the last 24 hours or 7 days (adsChanges status ok), so the paused campaign state and the 108 raw clicks reflect only Chris's own settings."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "The landing page has been frozen since click 25, and raw clicks have now reached 108 with only 2 ask_cta_click events recorded in that whole span. That is a thin engagement rate to carry through to the test log review."
+    "text": "The landing page has been frozen since click 25 and is now well past it at 108 raw clicks. Only 2 raw ask_cta_click events show against that volume, with zero review_cta_click and zero qualified enquiries recorded."
+   },
+   {
+    "who": "Dib",
+    "text": "Leads sit at 0 for both last7 and prior7, and generate_lead shows 0 since the test started, so there is no new unverified enquiry to grade against the qualified rule right now."
    },
    {
     "who": "Fishkin",
-    "text": "Organic Search sessions rose from 2 to 5 this period, the only unpaid signal worth trusting. AI Assistant sessions are still at zero for both last7 and prior7, so there is nothing to attribute there yet, and the 24 Direct sessions should not be read as organic demand."
+    "text": "Direct is 21 of 24 sessions last7 (up from 18) and remains mostly Chris plus untracked referrers, not demand. Organic Search actually slipped to 3 sessions from 4, and AI Assistant traffic is flat at 0, so there's no answer-engine signal to point to yet."
    }
   ],
   "actions": [
    {
+    "who": "Chris",
+    "text": "Raw paid clicks are at 108, past the 75-click checkpoint: check the test log for relevant versus qualified counts. If relevant clicks are 75 or more with zero qualified enquiries, the red flag is active."
+   },
+   {
     "who": "Marshall",
-    "text": "Confirm with Chris that the paused state is intentional: credit is exhausted and no qualified prospect has booked, so paid search should stay off per the standing rule."
+    "text": "Credit remaining is A$0, well under the A$30 trigger: the decision point is due now. Apply the rule, keep paid search paused unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked a review, and right now neither condition is met."
    },
    {
-    "who": "Dib",
-    "text": "Raw paid clicks have passed 75 (now 108), so check the test log now. With zero generate_lead and zero review_cta_click events on record, the zero-qualified red flag likely applies pending your manual grading."
+    "who": "Chris",
+    "text": "Standing item: logo and image assets for the serving ad groups are still outstanding."
    },
    {
-    "who": "Gardner",
-    "text": "Logo and image assets are still outstanding for the serving ad groups."
-   },
-   {
-    "who": "Wiebe",
-    "text": "The non-Agency RSA descriptions still claim 13.3 hours of admin per week and 99.6% success. These need updating to match current site stats."
+    "who": "Chris",
+    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Tue 8 Dec – Mon 14 Dec, vs the seven days before it",
+ "weeklySub": "Week of Wed 9 Dec – Tue 15 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
