@@ -1,47 +1,68 @@
 {
- "dateLine": "Thursday 17 December 2026",
- "edition": "daily",
+ "dateLine": "Friday 18 December 2026",
+ "edition": "weekly",
  "committee": {
-  "sub": "Morning brief · Thursday 17 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Friday 18 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "Ad spend is zero for the week (spendLast7 $0, campaignStatus PAUSED) and the landing-page-test credit is now fully drawn: creditRemainingExGst $0 against 108 raw clicks and $754.48 ex-GST spend, roughly $6.99 a click, with the credit expired since 1 Dec."
+    "text": "The A$600 promo credit is now fully spent (creditRemainingExGst A$0) against A$754.48 spent and 108 raw paid clicks since 6 Oct, and with zero qualified enquiries logged the pause rule has taken effect: campaignStatus now reads PAUSED."
    },
    {
     "who": "Vallaeys",
-    "text": "adsChanges shows no outside edits in the last 24h or 7d, so the flat figures (0 clicks, 0 conversions, 0 impressions last7) reflect the paused campaign rather than any external contamination."
+    "text": "No external Google Ads changes in the last 24 hours or 7 days (externalLast24h and externalLast7d both 0), so the pause and the 108 raw clicks logged are not contaminated by outside edits; Search Console data only runs through 15 Dec, two days behind the latest full day."
    },
    {
-    "who": "Gardner",
-    "text": "The dedicated /free-workflow-review.html page does not appear in today's top landing pages at all; the homepage took 6 of the week's sessions with the rest scattered across about-us and process pages, so the test page itself is getting no fresh traffic now the credit has run out."
+    "who": "Wiebe · Gardner",
+    "text": "Since the test began the landing page has logged just 2 raw ask_cta_click events against 108 raw paid clicks, with zero review_cta_click and zero generate_lead events, pointing to very low on-page conversion that still needs checking against the relevant and qualified log."
    },
    {
     "who": "Fishkin",
-    "text": "Organic Search dipped from 4 to 3 sessions and Search Console (data only through 14 Dec, two days behind yesterday) shows 364 impressions but just 3 clicks over 8 days, with every top query sitting past position 38, so unpaid and answer-engine visibility is still effectively nil; aiVisits stayed at zero again this week."
+    "text": "AI Assistant sessions rose to 2 this week from 0 prior, top source chatgpt.com, while Organic Search fell to 1 session from 6 and total sessions dropped 72% week on week (9 vs 32); with Paid Search at 0, organic and AI referral are the only unpaid signals left to watch, though AI referral numbers understate real traffic."
    }
   ],
   "actions": [
    {
     "who": "Marshall",
-    "text": "Credit remaining is $0 and expired 1 Dec, so hold the pause unless cost per qualified enquiry comes in at A$480 or less and at least one qualified prospect has booked a review; check this against Chris's test log before considering a restart."
-   },
-   {
-    "who": "Dib",
-    "text": "Raw paid clicks have reached 108, well past the 75-click checkpoint: have Chris confirm the relevant and qualified counts in the test log, since zero qualified enquiries at this volume trips the red flag."
-   },
-   {
-    "who": "Wiebe · Gardner",
-    "text": "Standing item: logo and image assets for the currently serving ad groups are still outstanding."
+    "text": "Credit is used up (creditRemainingExGst A$0) and no qualified enquiry has booked, so the pre-agreed rule confirms paid search should stay paused; only resume if cost per qualified enquiry proves A$480 or less with a booked review."
    },
    {
     "who": "Vallaeys",
-    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "text": "Raw paid clicks have passed 75 (108 since 6 Oct) with zero generate_lead events recorded; Chris should check the test log now, since relevant clicks at 75+ with zero qualified enquiries confirms the red flag."
+   },
+   {
+    "who": "Gardner",
+    "text": "Logo and image assets for the serving ad groups are still outstanding."
+   },
+   {
+    "who": "Wiebe",
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
- "weekly": [],
- "weeklySub": "Week of Thu 10 Dec – Wed 16 Dec, vs the seven days before it",
+ "weekly": [
+  [
+   "Landing-page test moved to pause,",
+   "the A$600 promo credit is fully spent (A$0 remaining, A$754.48 spent against 108 raw paid clicks) and with zero qualified enquiries logged, paid search is now PAUSED per the pre-agreed rule."
+  ],
+  [
+   "Traffic fell sharply,",
+   "sessions dropped 72% week on week (9 vs 32 prior), with Thu 17 at 4 sessions well below the 15 recorded on Thu 10 a week earlier."
+  ],
+  [
+   "No new leads,",
+   "generate_lead stayed at 0 this week and last, and the one genuine enquiry from 23 Sept remains the only unverified lead on record."
+  ],
+  [
+   "AI Assistant traffic appeared,",
+   "2 sessions arrived via chatgpt.com this week versus 0 the week before, while Organic Search slipped to 1 session from 6 and Direct traffic (largely untrackable) fell from 26 to 6."
+  ],
+  [
+   "Search visibility stayed weak,",
+   "Search Console data (through 15 Dec, lagging two days behind the latest full day) shows just 3 clicks from 362 impressions over 8 days, with top queries like \"custom business dashboards\" sitting beyond position 30."
+  ]
+ ],
+ "weeklySub": "Week of Fri 11 Dec – Thu 17 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
