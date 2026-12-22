@@ -1,47 +1,51 @@
 {
- "dateLine": "Tuesday 22 December 2026",
+ "dateLine": "Wednesday 23 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Tuesday 22 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Wednesday 23 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The landing-page test stands at 108 raw paid clicks and $754.48 ex GST spent, with credit remaining at $0 and zero qualified enquiries recorded (ask_cta_click 3, review_cta_click 0, generate_lead 0), so paid search correctly stays paused under the rule."
+    "text": "Raw cost per click is about A$6.99 (A$754.48 across 108 raw paid clicks since the test began), and with generate_lead and review_cta_click both still at 0 since start, the pause-unless rule has already triggered: campaignStatus is PAUSED and creditRemainingExGst sits at A$0."
    },
    {
     "who": "Vallaeys",
-    "text": "campaignStatus is PAUSED with spendLast7 and clicksLast7 both at $0, and no external account changes in the last 24 hours or 7 days, so the test numbers through this point are clean; average cost per click across the test works out to about $6.99, in line with the $7 cap."
-   },
-   {
-    "who": "Wiebe · Gardner",
-    "text": "Of 108 raw paid clicks only 3 reached ask_cta_click, the primary lower-commitment action, and none reached review_cta_click or generate_lead, so the page is not converting even into the question-form step."
+    "text": "adsChanges shows no external edits in the last 24h or 7 days, so the 108 raw paid clicks and A$754.48 spend logged since the test began are not contaminated by outside account activity."
    },
    {
     "who": "Fishkin",
-    "text": "AI Assistant sessions rose to 2 last7 from 0 prior7, top source chatgpt.com (undercounted, since many AI clicks land in Direct with no referrer). Organic Search held flat at 5 sessions both weeks, the only trustworthy unpaid signal, while Search Console (through 19 Dec, two days behind yesterday Mon 21) shows just 3 clicks from 389 impressions over 8 days, with only the brand term 'kontrol ai' ranking (position 1, 2 clicks)."
+    "text": "AI Assistant sessions appeared this week (aiVisits.last7 2, up from 0, all chatgpt.com), while Organic Search stayed thin at 5 sessions and Search Console shows only 4 clicks from 411 impressions through Sun 20, with most tracked queries sitting past position 40."
+   },
+   {
+    "who": "Dib",
+    "text": "Direct jumped to 45 sessions from 21 and total sessions rose 117% week on week (52 vs 24), but leads.last7 is still 0, so this is not demand evidence, it is largely Chris plus untracked referrers."
    }
   ],
   "actions": [
    {
     "who": "Marshall",
-    "text": "Credit remaining is $0, so the decision point is here: keep paid search paused unless cost per qualified enquiry is $480 or less and at least one qualified prospect has booked. Neither condition is met yet."
+    "text": "Apply the pause-unless rule now that creditRemainingExGst is A$0: keep paid search paused unless cost per qualified enquiry comes in at A$480 or less and at least one qualified prospect has booked a review. Neither condition is met yet."
    },
    {
     "who": "Dib",
-    "text": "Chris, check the test log: raw paid clicks are at 108, past the 75 mark, with zero qualified enquiries recorded, so the red flag condition applies."
+    "text": "Check the test log against the 75-click threshold now that raw paid clicks have reached 108. If relevant clicks are 75 or more with zero qualified enquiries, confirm the red flag."
    },
    {
     "who": "Gardner",
-    "text": "Logo and image assets for the serving ad groups are still outstanding."
+    "text": "The landing page stays frozen past the 25-click mark at 108 raw paid clicks. No headline, offer or CTA changes unless something is broken."
+   },
+   {
+    "who": "Gardner",
+    "text": "Logo and image assets for the serving ad groups are still an open item."
    },
    {
     "who": "Wiebe",
-    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success; update them to match current site stats."
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success. Update them to match current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Tue 15 Dec – Mon 21 Dec, vs the seven days before it",
+ "weeklySub": "Week of Wed 16 Dec – Tue 22 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
