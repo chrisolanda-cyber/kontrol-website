@@ -1,51 +1,72 @@
 {
- "dateLine": "Thursday 24 December 2026",
- "edition": "daily",
+ "dateLine": "Friday 25 December 2026",
+ "edition": "weekly",
  "committee": {
-  "sub": "Morning brief · Thursday 24 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Friday 25 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Vallaeys",
-    "text": "Campaign status is PAUSED and creditRemainingExGst is $0 (credit expired 1 Dec 2026), with review_cta_click still at 0 since the test started, so the pause rule holds; no outside Ads account changes detected (externalLast24h 0, externalLast7d 0)."
-   },
-   {
-    "who": "Marshall",
-    "text": "Across the whole landing page test, 108 raw paid clicks have cost $754.48 ex GST, around $7 each; with the credit now exhausted, cost per qualified enquiry still cannot be worked out until the single generate_lead event is graded."
+    "text": "The landing-page test credit is now fully drawn (creditRemainingExGst $0 against the A$600 pool, spendExGst $754.48 since 6 Oct), raw paid clicks sit at 108 and review_cta_click is still 0, so no qualified booking has been confirmed and the pause-unless rule now applies."
    },
    {
     "who": "Dib",
-    "text": "eventsSinceStart.generate_lead ticked up to 1 (formStartsLast7 also 1), an unverified enquiry candidate that needs checking against the Formspree or Cal.com source data and grading against the qualified rule."
+    "text": "leads.last7 shows 1 new generate_lead (formStartsLast7 also 1), an unverified enquiry Chris still needs to check against the qualified rule (real business, repeatable admin, named system) via its Formspree/Cal.com source tag."
    },
    {
     "who": "Fishkin",
-    "text": "aiVisits.last7 rose to 2 sessions from chatgpt.com (prior7 0), but this undercounts real AI traffic since many AI clicks land in Direct, which jumped to 46 from 17; Organic Search, the only trustworthy unpaid signal, sits at just 5 sessions, with Search Console data through 21 Dec still lagging about two days."
+    "text": "AI Assistant sessions fell to 0 this week from 2 prior7, with the chatgpt.com/ai-assistant source/medium pair also dropping to 0 from 2, while Direct jumped to 45 from 6 (sessions overall up 456% to 50), which per the direct caveat is not reliable unpaid demand; Organic Search only edged up to 5 from 1."
+   },
+   {
+    "who": "Wiebe · Gardner",
+    "text": "Since the headline freeze past click 25, raw ask_cta_click sits at just 2 against 108 total raw paid clicks, worth a test-log check on how many of those clicks were relevant and what they did on the frozen page."
    }
   ],
   "actions": [
    {
-    "who": "Vallaeys",
-    "text": "Credit remaining ex GST has hit $0, below the $30 trigger. Apply the pause rule: since review_cta_click is 0, no qualified prospect has booked a review, so paid search stays paused."
+    "who": "Marshall",
+    "text": "Raw paid clicks have reached 108, past the 75-click checkpoint: check the test log now, if relevant clicks are 75+ with zero qualified enquiries the campaign is red-flagged."
    },
    {
     "who": "Marshall",
-    "text": "Check the test log now that raw paid clicks have reached 108, well past the 75 mark. If relevant clicks are 75 or more with zero qualified enquiries logged, the campaign should be flagged red."
+    "text": "Credit remaining ex-GST is 0, the decision point is due: paid search stays paused unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked a review."
    },
    {
     "who": "Dib",
-    "text": "Grade the generate_lead event logged since the test started: check the Formspree or Cal.com email for its source data and record it in the test log as qualified or not."
+    "text": "Check the Formspree/Cal.com email for this week's generate_lead event, confirm its source and grade it in the test log."
    },
    {
     "who": "Gardner",
-    "text": "Standing item: logo and image assets for the currently serving ad groups are still outstanding."
+    "text": "Logo and image assets for the serving ad groups are still outstanding."
    },
    {
     "who": "Wiebe",
-    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
- "weekly": [],
- "weeklySub": "Week of Thu 17 Dec – Wed 23 Dec, vs the seven days before it",
+ "weekly": [
+  [
+   "Landing-page test credit spent out,",
+   "raw paid clicks reached 108 since the test began, the A$600 credit is fully drawn (creditRemainingExGst $0), and review_cta_click stayed at zero, so no qualified booking has been confirmed and the pause-unless rule now applies."
+  ],
+  [
+   "Traffic spiked but mostly Direct,",
+   "sessions jumped to 50 last7 from 9 prior7 (+456%), driven largely by Direct rising to 45 from 6, which per the direct caveat is not reliable evidence of unpaid demand."
+  ],
+  [
+   "One new unverified enquiry,",
+   "leads.last7 shows 1 new generate_lead event (matching formStartsLast7 of 1) that Chris still needs to check against the qualified-enquiry rule before it counts as a real lead."
+  ],
+  [
+   "AI Assistant visits dropped to zero,",
+   "aiVisits.last7 fell to 0 from 2 prior7 as the chatgpt.com/ai-assistant pair also dropped to 0 from 2, while Organic Search ticked up to 5 sessions from 1."
+  ],
+  [
+   "Search visibility stayed weak,",
+   "Search Console data (through 22 Dec, already a couple of days behind yesterday) logged just 3 clicks from 423 impressions over 8 days, with top queries like 'ai automation company' sitting at position 42 or worse."
+  ]
+ ],
+ "weeklySub": "Week of Fri 18 Dec – Thu 24 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
