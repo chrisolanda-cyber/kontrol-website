@@ -1,51 +1,51 @@
 {
- "dateLine": "Monday 28 December 2026",
+ "dateLine": "Tuesday 29 December 2026",
  "edition": "daily",
  "committee": {
-  "sub": "Morning brief · Monday 28 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Tuesday 29 December 2026 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The A$600 test credit is now at A$0 remaining after A$754.48 ex-GST spend on 108 raw paid clicks, and with review_cta_click still at 0 bookings the pause-unless rule isn't met, so the current PAUSED campaign status lines up with the rule."
+    "text": "The landing-page test credit is exhausted (creditRemainingExGst $0) after 108 raw paid clicks and A$754.48 ex-GST spend; campaignStatus is PAUSED, which lines up with the rule that paid search stays off unless cost per qualified enquiry is A$480 or less and a qualified prospect has booked."
    },
    {
     "who": "Vallaeys",
-    "text": "No external Google Ads changes were logged this week (externalLast24h 0, externalLast7d 0), so the test numbers stay clean, but raw paid clicks have reached 108, past the 75-click check-in point, so the test log needs a look for qualified counts."
+    "text": "No outside Ads edits logged (externalLast24h 0, externalLast7d 0), so nothing external is contaminating the test numbers; separately, raw totalPaidClicks (108) is well past the 75-click checkpoint, so the test log needs checking before any red-flag call is made."
    },
    {
-    "who": "Wiebe · Gardner",
-    "text": "Since the test started, ask_cta_click sits at 2 against review_cta_click at 0, so the short question form is getting a little traction while the deeper booking step still has zero takers."
+    "who": "Dib",
+    "text": "leads.last7 shows 1 new lead (formStartsLast7 1) against 0 the prior week, matching eventsSinceStart.generate_lead of 1; per the leads rule this is only an unverified enquiry candidate, not demand, until Chris grades it against the qualified checklist."
    },
    {
     "who": "Fishkin",
-    "text": "AI Assistant sessions dropped to 0 this week from 2 last week (chatgpt.com/ai-assistant fell to 0 from 2), organic search slipped to 2 sessions from 4, and the jump in Direct to 43 sessions (from 31) is not reliable evidence of unpaid demand given untracked referrers and AI clicks with no referrer."
+    "text": "Organic Search sessions fell to 0 this week from 5 prior, and AI Assistant sessions dropped to 0 from 2 (aiVisits.last7 0); Search Console data, only through 2026-12-26 and already a couple of days behind yesterday, shows 403 impressions but just 2 clicks, with 'ai automation company' sitting at position 40."
    }
   ],
   "actions": [
    {
-    "who": "Vallaeys",
-    "text": "Chris, check the test log now that raw paid clicks have hit 108, past the 75-click mark: if relevant clicks are 75 or more with zero qualified enquiries, the red flag fires. The page stays frozen regardless."
+    "who": "Marshall",
+    "text": "Apply the pause-unless rule now: creditRemainingExGst is $0, so paid search stays paused unless cost per qualified enquiry is A$480 or less and at least one qualified prospect has booked; confirm this against the test log."
    },
    {
     "who": "Marshall",
-    "text": "Treat the A$600 credit as exhausted (A$0 remaining) and keep paid search paused, since review_cta_click is still 0 and no qualified prospect has booked; only reopen if a qualified booking lands at A$480 or less cost per qualified enquiry."
+    "text": "Chris must check the test log: raw totalPaidClicks has reached 108, well past the 75-click mark; if relevant clicks are 75+ with zero qualified enquiries, the campaign is flagged red."
    },
    {
     "who": "Dib",
-    "text": "Check the Formspree and Cal.com email behind the new generate_lead (1 since test start, matching the Wed 23 Dec lead) and grade it against the qualified rule: real business, repeatable admin process, named system."
-   },
-   {
-    "who": "Gardner",
-    "text": "Logo and image assets for the serving ad groups are still outstanding."
+    "text": "Review the Formspree/Cal.com email behind the new generate_lead (1) to confirm its source and grade it against the qualified checklist in the test log."
    },
    {
     "who": "Wiebe",
-    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "text": "Standing item: logo and image assets for the currently serving ad groups are still outstanding."
+   },
+   {
+    "who": "Wiebe",
+    "text": "Standing item: RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
  "weekly": [],
- "weeklySub": "Week of Mon 21 Dec – Sun 27 Dec, vs the seven days before it",
+ "weeklySub": "Week of Tue 22 Dec – Mon 28 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
