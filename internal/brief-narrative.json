@@ -1,55 +1,76 @@
 {
- "dateLine": "Thursday 31 December 2026",
- "edition": "daily",
+ "dateLine": "Friday 1 January 2027",
+ "edition": "weekly",
  "committee": {
-  "sub": "Morning brief · Thursday 31 December 2026 · the committee’s read on the 7am numbers",
+  "sub": "Morning brief · Friday 1 January 2027 · the committee’s read on the 7am numbers",
   "items": [
    {
     "who": "Marshall",
-    "text": "The A$600 promo credit is now at $0 (expired 1 Dec) against 108 total paid clicks and $754.48 ex-GST spent, with review_cta_click still at 0 and no confirmed qualified enquiry, so the pre-agreed rule points to paid search staying paused."
+    "text": "The A$600 promo credit is now fully drawn (creditRemainingExGst A$0) against A$754.48 of landing-page test spend and 108 raw clicks, and Google Ads shows campaignStatus PAUSED with spendLast7 at A$0, so the test has run its course on spend."
+   },
+   {
+    "who": "Vallaeys",
+    "text": "No external account edits in the last 24h or 7d (adsChanges.externalLast24h and externalLast7d both 0), so the 108 raw clicks and the test numbers are clean of outside interference."
    },
    {
     "who": "Wiebe · Gardner",
-    "text": "totalPaidClicks has reached 108, well past the click-25 freeze point, and the ask-first step (ask_cta_click 2) is still outpacing the deeper booking step (review_cta_click 0), both low in absolute terms."
+    "text": "Since the test began, ask_cta_click sits at 2 and review_cta_click at 0, so the lighter-weight question form is the only action getting any pickup; the page has been frozen since click 25 under the pre-written rule."
    },
    {
     "who": "Dib",
-    "text": "eventsSinceStart.generate_lead ticked up to 1, tracing to the leads:1 entry on Wed 23 in dailySeries; this is an unverified enquiry Chris needs to grade against the qualified rule, and leads sit at 0 for last7 versus 1 for prior7 so nothing further has moved since."
+    "text": "eventsSinceStart.generate_lead shows 1 since the test started, and leads fell to 0 this week from 1 the week prior; this is still just an unverified enquiry candidate, not confirmed demand, until Chris grades it against the qualified rule."
    },
    {
     "who": "Fishkin",
-    "text": "AI Assistant sessions dropped to 0 this week from 2 prior (topSource now null) and Organic Search, the only trustworthy unpaid signal, fell from 5 to 2 sessions; Search Console (through 28 Dec, lagging) still shows the top page at position 40 with 127 impressions and 0 clicks."
+    "text": "Organic Search (the only trustworthy unpaid signal) slipped from 5 sessions to 3 this week, while Direct still carries 42 of the 46 total sessions; that is mostly Chris plus untracked referrers, not evidence of organic demand."
    }
   ],
   "actions": [
    {
+    "who": "Dib",
+    "text": "Check the Formspree/Cal.com email for the one generate_lead event since the test started and grade it in the test log against the real business plus repeatable admin plus named system rule."
+   },
+   {
     "who": "Marshall",
-    "text": "Credit is used up and no booking has occurred, so apply the rule: keep paid search paused unless cost per qualified enquiry proves to be $480 or less and at least one qualified prospect books a review."
+    "text": "totalPaidClicks is at 108 and creditRemainingExGst has hit A$0, so the decision point is due: paid search stays paused unless cost per qualified enquiry comes in at A$480 or less and at least one qualified prospect has booked a review."
    },
    {
-    "who": "Dib",
-    "text": "totalPaidClicks has passed the 75-click check point at 108: pull the test log now and confirm whether qualified enquiries are still at zero, which would fire the red flag."
-   },
-   {
-    "who": "Dib",
-    "text": "Check the Formspree/Cal.com email behind the new generate_lead event for its source and grade it in the test log against the qualified rule."
+    "who": "Vallaeys",
+    "text": "With totalPaidClicks past 75, have Chris check the test log now; if relevant clicks are 75-plus with zero qualified enquiries the red flag applies."
    },
    {
     "who": "Gardner",
-    "text": "The landing page has been frozen since click 25; with clicks now at 108, leave headline, offer and CTAs unchanged unless something is broken."
-   },
-   {
-    "who": "Gardner",
-    "text": "Logo and image assets for the serving ad groups are still outstanding."
+    "text": "Standing item: logo and image assets for the serving ad groups are still outstanding."
    },
    {
     "who": "Wiebe",
-    "text": "RSA descriptions on the non-Agency ads still claim 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
+    "text": "Standing item: RSA descriptions on the non-Agency ads still quote 13.3 hours of admin per week and 99.6% success and need updating to current site stats."
    }
   ]
  },
- "weekly": [],
- "weeklySub": "Week of Thu 24 Dec – Wed 30 Dec, vs the seven days before it",
+ "weekly": [
+  [
+   "Landing-page test has effectively concluded,",
+   "108 raw clicks since 6 Oct, the A$600 promo credit fully drawn (A$0 remaining), and the campaign now PAUSED; one generate_lead event since launch still needs grading as qualified or not."
+  ],
+  [
+   "Traffic eased again,",
+   "sessions fell 8% to 46 this week from 50 the week before, with yesterday (Thu 31) at 2 sessions versus 1 on Thu 24 the week prior."
+  ],
+  [
+   "Leads stayed flat,",
+   "0 new leads this week versus 1 the week before; the one genuine enquiry on record remains the 23 Sept email from a wholesale food business with an unverified traffic source."
+  ],
+  [
+   "Channels leaned heavily on Direct,",
+   "42 of 46 sessions sat in Direct (largely Chris plus untracked referrers), Organic Search slipped from 5 to 3 sessions, and Paid Search and AI Assistant both sat at zero."
+  ],
+  [
+   "Search visibility stayed thin,",
+   "Search Console data (through 29 Dec, lagging two days behind) shows just 3 clicks from 378 impressions over 8 days, with the brand query 'kontrol ai' the only term ranking in the top 3."
+  ]
+ ],
+ "weeklySub": "Week of Fri 25 Dec – Thu 31 Dec, vs the seven days before it",
  "adsChanges": {
   "status": "ok",
   "externalLast24h": 0,
